@@ -63,8 +63,10 @@
   <ItemGroup>
     <Compile Include="Assets\QuickOutline\Scripts\Outline.cs" />
     <Compile Include="Assets\Downlaoded Assets\Joystick Pack\Examples\JoystickSetterExample.cs" />
+    <Compile Include="Assets\_Test_Work\Scirpt\Player_Scripts\PlayerMovementScript.cs" />
     <Compile Include="Assets\Downlaoded Assets\Joystick Pack\Examples\JoystickPlayerExample.cs" />
     <Compile Include="Assets\Downlaoded Assets\Joystick Pack\Scripts\Joysticks\FixedJoystick.cs" />
+    <Compile Include="Assets\Default_Assets\Input_Action.cs" />
     <Compile Include="Assets\Downlaoded Assets\Joystick Pack\Scripts\Base\Joystick.cs" />
     <Compile Include="Assets\Downlaoded Assets\Joystick Pack\Scripts\Joysticks\VariableJoystick.cs" />
     <Compile Include="Assets\Default_Assets\TutorialInfo\Scripts\Readme.cs" />
